@@ -14,7 +14,7 @@ root@epid-lab:~# cat /etc/motd
     ╚═╝ ╚═══╝ ╚══════╝╚═╝  ╚═╝   ╚═╝  ╚═╝  ╚═╝╚═╝  ╚═╝
 ```
 
-> Статус стенда: `РАБОТАЕТ`<!-- stand_status (dynamic) -->  
+> Статус стенда: `ПРОСТОЙ`<!-- stand_status (dynamic) -->  
 > Текущая миссия: `ИССЛЕДОВАНИЕ`<!-- mission (dynamic) -->
 
 ```console
